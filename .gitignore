@@ -1,0 +1,23 @@
+# Python кеші
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Віртуальні середовища
+.env/
+venv/
+
+# Docker кеш
+*.log
+*.swp
+
+# Файли IDE
+.vscode/
+.idea/
+
+# Бази даних
+*.db
+
+# Інші тимчасові файли
+.DS_Store
